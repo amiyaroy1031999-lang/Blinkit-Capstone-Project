@@ -1,0 +1,2 @@
+# Blinkit-Capstone-Project
+Blinkit Delivery SLA Diagnostic — Where the 10-Minute Promise Breaks, Why, and the Three Fixes to Make First
